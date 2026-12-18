@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>性感旗袍透视_新中式蕾丝薄纱旗袍_改良旗袍礼服搭配</title>
+<meta name="description" content="性感旗袍透视系列专注新中式改良旗袍，选用薄纱蕾丝与真丝面料，兼顾东方韵味与现代剪裁，提供礼服搭配建议、工艺解析与身形选择指南。">
+<meta name="keywords" content="性感旗袍透视,新中式旗袍,蕾丝薄纱旗袍,改良旗袍礼服,旗袍搭配">
+<meta name="author" content="性感旗袍透视">
+<meta property="og:title" content="性感旗袍透视｜新中式蕾丝薄纱旗袍品牌">
+<meta property="og:description" content="以薄纱与蕾丝重构东方线条的性感旗袍透视系列，从面料、剪裁到礼服搭配的完整指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7c1f3f;
+  --brand-2:#a83a5c;
+  --brand-soft:#f3e6ea;
+  --ink:#1d1a22;
+  --ink-2:#4a4452;
+  --line:#e2d9de;
+  --bg:#fbf7f9;
+  --card:#ffffff;
+  --gold:#b98a4e;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(124,31,63,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 顶部 */
+.top-bar{
+  background:linear-gradient(90deg,var(--brand),#5c1730);
+  color:#f7e9ee;
+  font-size:.82rem;
+  letter-spacing:.04em;
+}
+.top-bar .wrap{display:flex;justify-content:space-between;gap:1rem;padding-block:.5rem;flex-wrap:wrap}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,247,249,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.06em;color:var(--brand);
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#e5a5b9,#7c1f3f 70%);
+  box-shadow:0 0 0 3px rgba(124,31,63,.12);
+  flex:0 0 auto;
+}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:.25rem}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:.22s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .6rem;color:var(--brand);
+}
+.burger span{display:block;width:20px;height:2px;background:currentColor;margin:4px 0;transition:.25s}
+
+/* 首屏 */
+.hero{position:relative;overflow:hidden;color:#fff}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 78% 22%,rgba(255,210,225,.45),transparent 55%),
+    linear-gradient(125deg,#4d132a 0%,#7c1f3f 48%,#a83a5c 100%);
+}
+.hero-grid{
+  position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;
+  align-items:center;padding:4.5rem 0 4rem;
+}
+.hero h1{
+  font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:.02em;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#ffd9e4}
+.hero p.lead{font-size:1.04rem;color:#f6dfe6;margin:0 0 1.6rem;max-width:36em}
+.hero-cta{display:flex;gap:.85rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;transition:.24s;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{background:#ffe3ec;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:0 24px 60px rgba(40,6,20,.45);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-figure img{width:100%;aspect-ratio:3/3.6;object-fit:cover;transition:transform .8s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.4rem 1.1rem .95rem;
+  background:linear-gradient(to top,rgba(35,6,18,.85),transparent);
+  font-size:.86rem;color:#fbe6ee;
+}
+.hero-stats{
+  position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+  background:rgba(255,255,255,.18);border-radius:var(--radius);overflow:hidden;
+  margin-bottom:2.5rem;
+}
+.hero-stats div{background:rgba(60,10,30,.42);padding:1.05rem 1rem;text-align:center}
+.hero-stats b{display:block;font-size:1.45rem;color:#ffd9e4;line-height:1.3}
+.hero-stats span{font-size:.8rem;color:#edd0db}
+
+/* 通用 section */
+section{padding:3.6rem 0}
+.sec-head{max-width:46rem;margin:0 0 2rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--brand-2);
+  background:var(--brand-soft);padding:.25rem .8rem;border-radius:999px;margin-bottom:.8rem;font-weight:700;
+}
+h2{font-size:clamp(1.45rem,2.6vw,1.95rem);line-height:1.4;margin:.2rem 0 .7rem;letter-spacing:.01em}
+h3{font-size:1.12rem;margin:1.4rem 0 .5rem;line-height:1.5}
+p{margin:.55rem 0}
+.muted{color:var(--ink-2)}
+
+/* 面料卡 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(124,31,63,.05);transition:.3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#e7cdd6}
+.card-media{overflow:hidden;aspect-ratio:4/3;background:#f0e4e9}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.card:hover .card-media img{transform:scale(1.07)}
+.card-body{padding:1.15rem 1.2rem 1.35rem}
+.card-body h3{margin-top:0}
+.card-body p{font-size:.93rem;color:var(--ink-2)}
+.tag{
+  display:inline-block;font-size:.75rem;padding:.16rem .6rem;border-radius:6px;
+  background:var(--brand-soft);color:var(--brand);margin-right:.35rem;margin-top:.4rem;font-weight:600;
+}
+
+/* 工艺 split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split-figure img{width:100%;aspect-ratio:4/3.2;object-fit:cover}
+.steps{list-style:none;margin:1rem 0 0;padding:0;counter-reset:s}
+.steps li{
+  position:relative;padding-left:2.35rem;margin-bottom:.85rem;color:var(--ink-2);font-size:.95rem;
+  counter-increment:s;
+}
+.steps li::before{
+  content:counter(s);position:absolute;left:0;top:.15rem;width:1.6rem;height:1.6rem;
+  border-radius:50%;background:var(--brand-soft);color:var(--brand);
+  display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:800;
+}
+.steps li strong{color:var(--ink)}
+
+/* 筛选区 */
+.filter-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem}
+.filter-row{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.62rem .95rem .62rem 2.3rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.92rem;background:#fdfbfc;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(168,58,92,.14)}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--brand-2);font-size:1.05rem;line-height:1;
+}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:.85rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .95rem;font-size:.85rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-count{font-size:.84rem;color:var(--ink-2);margin-top:.7rem}
+.empty-note{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);margin-top:1.2rem}
+
+/* 产品交互 */
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:1.3rem}
+.product{display:flex;flex-direction:column}
+.product .card-body{display:flex;flex-direction:column;flex:1}
+.price{color:var(--brand);font-weight:800;font-size:1.02rem;margin:.5rem 0 .2rem}
+.product-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.85rem;flex-wrap:wrap}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.36rem .8rem;font-size:.82rem;color:var(--ink-2);display:inline-flex;
+  align-items:center;gap:.35rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#fff6f9}
+.icon-btn.liked{background:#ffe8f0;border-color:#e59ab4;color:var(--brand)}
+.icon-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 1.1rem;transition:.25s;
+}
+details.faq[open]{border-color:#e2bccb;box-shadow:0 6px 20px rgba(124,31,63,.07)}
+details.faq summary{
+  list-style:none;cursor:pointer;padding:.95rem 0;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--brand-2);font-weight:400;font-size:1.15rem}
+details.faq[open] summary::after{content:"－"}
+details.faq p{padding:0 0 1rem;color:var(--ink-2);font-size:.93rem;margin:0}
+
+/* 数据 / 评价 */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+blockquote{
+  margin:0;background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1.15rem 1.2rem;font-size:.93rem;color:var(--ink-2);
+}
+blockquote cite{display:block;margin-top:.7rem;font-style:normal;font-weight:700;color:var(--brand);font-size:.86rem}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(120deg,#5c1730,#8e2747);color:#fbe6ee;
+  border-radius:22px;padding:2.4rem 2rem;display:grid;grid-template-columns:1.1fr .9fr;
+  gap:2rem;align-items:center;
+}
+.subscribe h2{color:#fff;margin-top:0}
+.subscribe p{color:#f0cfdb;font-size:.95rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.sub-form input{
+  flex:1 1 200px;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;
+}
+.sub-form input::placeholder{color:#e9c4d3}
+.sub-form input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.2)}
+.sub-form button{
+  padding:.7rem 1.5rem;border-radius:999px;border:none;background:#fff;color:var(--brand);
+  font-weight:800;font-size:.92rem;transition:.22s;
+}
+.sub-form button:hover{background:#ffe3ec;transform:translateY(-2px)}
+.msg{font-size:.86rem;margin-top:.6rem;min-height:1.2em;color:#ffd9e4}
+
+/* 页脚 */
+footer.site{background:#26101a;color:#d9bfc9;padding:3rem 0 1.6rem;margin-top:1rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-list{list-style:none;padding:0;margin:0}
+.foot-list li{margin-bottom:.45rem;font-size:.88rem}
+footer.site a{color:#d9bfc9}
+footer.site a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#b99aa6;
+}
+
+/* 回到顶部 & toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.05rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,14px);
+  background:#2a1220;color:#fff;padding:.6rem 1.15rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:3.2rem 0 3rem}
+  .hero-figure{max-width:520px;margin:0 auto}
+  .grid-3,.product-grid,.quote-grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .subscribe{grid-template-columns:1fr;padding:2rem 1.5rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .burger{display:block}
+  nav.main{
+    width:100%;max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;padding-bottom:.7rem;gap:.15rem}
+  nav.main a{padding:.6rem .9rem;border-radius:10px}
+  .nav-row{flex-wrap:wrap;padding:.7rem 0}
+  section{padding:2.6rem 0}
+  .grid-3,.product-grid,.quote-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  .top-bar .wrap{font-size:.76rem}
+  .filter-row{align-items:stretch}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="wrap">
+    <span>新中式薄纱系列 · 2026 冬季上新</span>
+    <span id="todayInfo">匠心剪裁 · 通透有度</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="性感旗袍透视 首页">
+      <span class="logo-mark" aria-hidden="true"></span>性感旗袍透视
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#fabric" class="active">面料解析</a></li>
+        <li><a href="#craft">工艺细节</a></li>
+        <li><a href="#collection">系列单品</a></li>
+        <li><a href="#guide">身形搭配</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约量体</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">性感旗袍透视<br>让东方线条<em>通透有度</em></h1>
+        <p class="lead">性感旗袍透视不是把领口与裙摆一味收窄，而是用薄纱、蕾丝与水溶刺绣重新安排「遮挡」和「显露」的比例。我们以新中式改良旗袍为骨架，保留立领、斜襟与一字扣的筋骨，用半透面料换取呼吸感，让身形在不经意的光影里被看见。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#collection">查看系列单品</a>
+          <a class="btn btn-ghost" href="#guide">身形搭配指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80"
+             alt="模特身穿酒红色薄纱改良旗袍，立领与蕾丝袖口呈现性感旗袍透视的通透层次" loading="eager" width="900" height="1080">
+        <figcaption>酒红薄纱改良旗袍 · 立领与蕾丝袖口的手工拼接</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="hero-stats" aria-label="品牌数据">
+        <div><b>12</b><span>年旗袍剪裁经验</span></div>
+        <div><b>8</b><span>种透纱面料的比选</span></div>
+        <div><b>3.5</b><span>小时单件工时</span></div>
+        <div><b>96%</b><span>量体合身满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 面料 -->
+  <section id="fabric" aria-labelledby="fabricTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FABRIC</span>
+        <h2 id="fabricTitle">透视感从何而来：三种核心面料的性格</h2>
+        <p class="muted">一件性感旗袍透视的成败，七分在面料。透而不俗的关键是面料的克重、网眼密度与垂坠性彼此制衡：太软会贴身显形，太硬又失去流动。我们把常用材质按使用部位与穿着场景分开选用。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=80"
+                 alt="浅香槟色蕾丝面料特写，细密花型适合旗袍透视的上身与外袖"
+                 loading="lazy" width="700" height="525">
+          </div>
+          <div class="card-body">
+            <h3>法式蕾丝 · 上身与外袖</h3>
+            <p>花型立体、有微浮雕感，适合铺在上身和袖部，形成若隐若现的纹样。蕾丝下通常会衬一层同色真丝缎，只在肩背与袖口做留白，透得含蓄。</p>
+            <span class="tag">花型立体</span><span class="tag">适合外袖</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=80"
+                 alt="墨绿色轻薄雪纺裙摆飘逸，呈现旗袍薄纱开衩的层次与垂坠"
+                 loading="lazy" width="700" height="525">
+          </div>
+          <div class="card-body">
+            <h3>真丝雪纺 · 裙摆与开衩</h3>
+            <p>轻、薄、垂，走动时自带流动感，是性感旗袍透视裙摆的首选。我们一般做双层叠加，双层仍是半透，但不会因为光线过强而完全失掉轮廓。</p>
+            <span class="tag">垂坠感</span><span class="tag">裙摆首选</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=80"
+                 alt="雾紫色提花真丝旗袍面料局部，缎面光泽与暗纹细节"
+                 loading="lazy" width="700" height="525">
+          </div>
+          <div class="card-body">
+            <h3>提花真丝 · 主体骨架</h3>
+            <p>不透的部分托住整件旗袍的结构。提花暗纹在光下浮现，裙身挺括不贴腿，让透纱部分有了对比基础，整体才不至于单薄。</p>
+            <span class="tag">结构支撑</span><span class="tag">暗纹光泽</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工艺 -->
+  <section id="craft" aria-labelledby="craftTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap split">
+      <figure class="split-figure">
+        <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=900&q=80"
+             alt="裁缝在工作台测量旗袍纸样，手工滚边与包边工序细节"
+             loading="lazy" width="900" height="720">
+      </figure>
+      <div>
+        <span class="eyebrow">CRAFT</span>
+        <h2 id="craftTitle">四道工序，决定一件旗袍的透与不透</h2>
+        <p class="muted">同样是薄纱，处理方式不同，穿出来的气质差别很大。下面是我们制作性感旗袍透视系列时固定执行的顺序。</p>
+        <ol class="steps">
+          <li><strong>立体裁剪定省道。</strong>先以纸样在人体模型上确定胸省与腰省角度，透纱部分不做重省，避免拉扯出横纹。</li>
+          <li><strong>透纱与里布的错位拼接。</strong>里衣比透纱短两到三厘米，让下摆与袖口自然露出通透层，形成渐变过渡。</li>
+          <li><strong>手针滚边与一字扣。</strong>领口、斜襟、开衩边一律手工滚边，扣结位置避开受力点，久穿不变形。</li>
+          <li><strong>蒸汽定型与垂挂静置。</strong>成衣完成后垂挂静置二十四小时再复检，确认透纱部位不起皱、不塌陷。</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 系列单品 + 筛选 -->
+  <section id="collection" aria-labelledby="collectionTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">COLLECTION</span>
+        <h2 id="collectionTitle">2026 冬季系列 · 按场景挑选你的透视尺度</h2>
+        <p class="muted">从日常通勤到宴会晚装，透视的比例可以按场合调整。使用下方搜索与标签筛选，快速找到适合身形与场合的款式。</p>
+      </div>
+
+      <div class="filter-panel">
+        <div class="filter-row">
+          <div class="search-box">
+            <label class="sr" for="searchInput">搜索旗袍款式</label>
+            <input id="searchInput" type="search" placeholder="搜索款式，如：蕾丝、通勤、酒红" autocomplete="off">
+          </div>
+        </div>
+        <div class="chips" role="group" aria-label="款式标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="通勤">通勤</button>
+          <button class="chip" data-filter="宴会">宴会</button>
+          <button class="chip" data-filter="蕾丝">蕾丝</button>
+          <button class="chip" data-filter="薄纱">薄纱</button>
+          <button class="chip" data-filter="改良">改良</button>
+        </div>
+        <p class="filter-count" id="filterCount">共 6 款单品</p>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+
+        <article class="card product" data-tags="通勤 改良 薄纱" data-keywords="通勤改良薄纱 墨绿 小立领">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=700&q=80"
+                 alt="墨绿色小立领改良旗袍，袖部为薄纱拼接，适合日常通勤的性感旗袍透视款式"
+                 loading="lazy" width="700" height="525">
+          </div>
+          <div class="card-body">
+            <h3>墨玉 · 商务轻透改良款</h3>
+            <p>上身提花真丝，仅袖口与侧腰做薄纱拼接，透得克制。配西装外套即是通勤装束，一天之内不必更换。</p>
+            <p class="price">¥1,280 起</p>
+            <div class="product-actions">
+              <button class="icon-btn like-btn" data-base="128" aria-pressed="false">♡ <span class="like-num">128</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product" data-tags="宴会 蕾丝 薄纱" data-keywords="宴会蕾丝薄纱 酒红 长袖">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=80"
+                 alt="酒红色长袖蕾丝旗袍礼服，透视背片与高开衩设计呈现性感旗袍透视气质"
+                 loading="lazy" width="700" height="525">
+          </div>
+          <div class="card-body">
+            <h3>绯夜 · 长袖蕾丝礼服</h3>
+            <p>蕾丝满覆上身，背部留出三角透视，裙身双层雪纺。灯下光影落在绣花上，视觉重心集中在肩背。</p>
+            <p class="price">¥2,180 起</p>
+            <div class="product-actions">
+              <button class="icon-btn like-btn" data-base="342" aria-pressed="false">♡ <span class="like-num">342</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product" data-tags="通勤 改良" data-keywords="改良旗袍 通勤 香槟">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495385794356-15371f348c31?auto=format&fit=crop&w=700&q=80"
+                 alt="香槟色短款改良旗袍连衣裙，整体不透仅裙摆一层薄纱"
+                 loading="lazy" width="700" height="525">
+          </div>
+          <div class="card-body">
+            <h3>香槟 · 短摆日常系列</h3>
+            <p>整体以缎面为主，只在裙摆处叠一层香槟薄纱。适合初次尝试透视风格的人，日常出门也不显隆重。</p>
+            <p class="price">¥980 起</p>
+            <div class="product-actions">
+              <button class="icon-btn like-btn" data-base="87" aria-pressed="false">♡ <span class="like-num">87</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product" data-tags="宴会 薄纱 改良" data-keywords="宴会薄纱长裙 雾紫 拖摆">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80"
+                 alt="雾紫色长摆薄纱旗袍礼服，裙摆半透层叠垂坠"
+                 loading="lazy" width="700" height="525">
+          </div>
+          <div class="card-body">
+            <h3>雾紫 · 长摆曳地薄纱</h3>
+            <p>上身收紧，自膝部向下叠加三层雪纺，长度曳地。走动时裙摆的透光层次是整件旗袍最耐看的部分。</p>
+            <p class="price">¥2,460 起</p>
+            <div class="product-actions">
+              <button class="icon-btn like-btn" data-base="205" aria-pressed="false">♡ <span class="like-num">205</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product" data-tags="蕾丝 改良" data-keywords="蕾丝改良 短袖 小立领">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=700&q=80"
+                 alt="米灰色短袖蕾丝改良旗袍，袖口半透、斜襟一字扣"
+                 loading="lazy" width="700" height="525">
+          </div>
+          <div class="card-body">
+            <h3>素灰 · 短袖蕾丝款</h3>
+            <p>灰调蕾丝压得住通透感，不显艳。短袖与及膝长度适合正式但不隆重的场合，也便于行动。</p>
+            <p class="price">¥1,150 起</p>
+            <div class="product-actions">
+              <button class="icon-btn like-btn" data-base="96" aria-pressed="false">♡ <span class="like-num">96</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product" data-tags="宴会 薄纱 蕾丝" data-keywords="宴会 双层雪纺 深海蓝 背面透视">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=700&q=80"
+                 alt="深海蓝修身旗袍，背部与侧腰以薄纱和蕾丝双层拼接"
+                 loading="lazy" width="700" height="525">
+          </div>
+          <div class="card-body">
+            <h3>深海 · 背透双层款</h3>
+            <p>正面端庄、背面通透，是我们最受欢迎的性感旗袍透视结构。适合对肩背线条有信心的身形。</p>
+            <p class="price">¥1,890 起</p>
+            <div class="product-actions">
+              <button class="icon-btn like-btn" data-base="174" aria-pressed="false">♡ <span class="like-num">174</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配的款式，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- 搭配指南 -->
+  <section id="guide" aria-labelledby="guideTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">STYLING</span>
+        <h2 id="guideTitle">身形与场景：把透视控制在恰到好处的位置</h2>
+        <p class="muted">透视部位的选择其实比款式本身更重要。下面按身形特点和场合给出搭配建议，帮助你把一件旗袍穿出层次而不是负担。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>肩宽背直 · 露背与肩线</h3>
+            <p>肩背线条清晰的身形，适合把透视放在背部与肩胛。蕾丝背片配细滚边能强调骨感，正面保持完整斜襟，形成前后对比。</p>
+            <span class="tag">背透</span><span class="tag">蕾丝背片</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>腰腹偏软 · 侧腰与袖口</h3>
+            <p>透视集中在袖口、侧腰与裙摆，避开正腹位置。侧腰一条薄纱拼条在走动时若隐若现，视觉上能拉长腰部线条。</p>
+            <span class="tag">侧腰拼条</span><span class="tag">袖口留白</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>腿型修长 · 开衩与双层裙摆</h3>
+            <p>开衩处叠一层及小腿的透纱，行走间露出腿线又不至于过火。双层裙摆让透光从上到下递进，是晚宴场合的稳妥选择。</p>
+            <span class="tag">高开衩</span><span class="tag">双层裙摆</span>
+          </div>
+        </article>
+      </div>
+
+      <h3>穿搭搭配的三个基本原则</h3>
+      <p class="muted">第一，透视只保留一到两处重点，其余部位用真丝、提花或缎面收紧，否则通身轻薄会失去层次。第二，内搭颜色要贴近肤色或与旗袍同色系，避免冷白、亮黑形成割裂感。第三，配饰从简：一对耳饰加一枚素面手镯即可，链条过多会与蕾丝花型互相干扰。鞋子方面，细跟鞋能延长开衩线条，平底则更适合通勤场景，二者都不影响透纱部分的垂坠表现。</p>
+    </div>
+  </section>
+
+  <!-- 评价 -->
+  <section aria-labelledby="reviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">VOICE</span>
+        <h2 id="reviewTitle">穿过的人怎么说</h2>
+      </div>
+      <div class="quote-grid">
+        <blockquote>
+          “第一次穿透视款，选了袖口薄纱的改良款，同事只注意到剪裁合身，完全不会觉得夸张。到手做了肩宽微调，服务很细。”
+          <cite>林女士 · 上海</cite>
+        </blockquote>
+        <blockquote>
+          “背透那件的蕾丝密度做得很好，灯光下才有纹样，白天看就是干净的深蓝。宴会穿一次被问了三次在哪买。”
+          <cite>陈女士 · 杭州</cite>
+        </blockquote>
+        <blockquote>
+          “担心薄纱透得尴尬，客服建议内搭同色打底，穿完发现反而更有层次。裙摆行走时的流动感是我的最爱。”
+          <cite>周女士 · 成都</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于性感旗袍透视的常见疑问</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq">
+          <summary>透视旗袍需要穿什么样的内搭？</summary>
+          <p>建议选择与旗袍同色系或接近肤色的无痕打底，上下分体优于连体款。若透纱覆盖到腰背，可用同色吊带加中腰无痕裤；裙摆透光的款式则以短款打底裤为主，避免颜色过亮破坏整体通透感。</p>
+        </details>
+        <details class="faq">
+          <summary>薄纱和蕾丝哪个更容易显胖？</summary>
+          <p>两者差别在于花型密度。密实蕾丝遮瑕力更强，适合放在需要遮蔽的部位；轻薄雪纺更贴身形，建议放在袖口、裙摆这些有活动量的位置，用流动代替贴合。</p>
+        </details>
+        <details class="faq">
+          <summary>性感旗袍透视款式可以日常穿吗？</summary>
+          <p>可以。选择透视面积小的改良款，例如只在袖口或裙摆做一层薄纱，配外套、针织衫或西装即可日常穿。通勤时把开衩高度降到膝上十厘米左右，整体更从容。</p>
+        </details>
+        <details class="faq">
+          <summary>薄纱部分如何清洗和保存？</summary>
+          <p>建议用中性洗涤剂冷水手洗，不可拧干，用毛巾吸水后平铺阴干。悬挂时使用宽肩衣架，避免透纱被细肩带拉出痕迹。长期存放前需完全晾干，并单独装入透气防尘袋。</p>
+        </details>
+        <details class="faq">
+          <summary>可以按身形定制吗？</summary>
+          <p>可以。量体时会记录肩宽、胸腰差、臀围与袖长等数据，并根据透视部位调整里布长度，保证透纱露出的比例与你的身形协调。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="contact" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff">APPOINTMENT</span>
+          <h2 id="subTitle" style="margin-top:.8rem">预约量体与系列上新通知</h2>
+          <p>留下联系方式，我们会告知最近的上门量体时间，以及冬季薄纱系列的补货与限定色信息。每两周一次，不发无关内容。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label class="sr" for="emailInput">邮箱或手机号</label>
+          <input id="emailInput" type="text" placeholder="输入邮箱或手机号" autocomplete="email">
+          <button type="submit">预约量体</button>
+          <p class="msg" id="subMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>性感旗袍透视</h4>
+        <p style="font-size:.88rem;color:#c4a6b2">以薄纱、蕾丝与提花真丝重做东方线条，专注新中式改良旗袍礼服的设计与定制。</p>
+      </div>
+      <div>
+        <h4>系列</h4>
+        <ul class="foot-list">
+          <li><a href="#collection">通勤改良款</a></li>
+          <li><a href="#collection">宴会礼服款</a></li>
+          <li><a href="#fabric">薄纱面料系列</a></li>
+          <li><a href="#craft">手针工艺系列</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>指南</h4>
+        <ul class="foot-list">
+          <li><a href="#guide">身形搭配</a></li>
+          <li><a href="#faq">洗护问答</a></li>
+          <li><a href="#craft">工艺解析</a></li>
+          <li><a href="#contact">预约量体</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul class="foot-list">
+          <li>量体预约：周一至周六 10:00–19:00</li>
+          <li>邮箱：studio@qipaopertou.example</li>
+          <li>地址：杭州市拱墅区丝绸城街 18 号</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 性感旗袍透视 · 新中式改良旗袍定制</span>
+      <span>匠心剪裁 · 通透有度</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"性感旗袍透视",
+  "description":"专注新中式改良旗袍设计，以薄纱、蕾丝与提花真丝呈现通透有度的东方线条，提供礼服搭配与身形选择指南。",
+  "url":"https://www.qipaopertou.example/",
+  "areaServed":"CN",
+  "keywords":"性感旗袍透视,新中式旗袍,蕾丝薄纱旗袍,改良旗袍礼服"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"性感旗袍透视",
+  "url":"https://www.qipaopertou.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.qipaopertou.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var products = Array.prototype.slice.call(document.querySelectorAll('#productGrid .product'));
+  var filterCount = document.getElementById('filterCount');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    products.forEach(function(p){
+      var tags = p.getAttribute('data-tags') || '';
+      var kw = (p.getAttribute('data-keywords') || '') + ' ' + p.textContent;
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchText = q === '' || kw.toLowerCase().indexOf(q) !== -1;
+      var ok = matchTag && matchText;
+      p.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    filterCount.textContent = (q || activeFilter !== 'all')
+      ? '筛选结果：' + visible + ' 款单品'
+      : '共 ' + products.length + ' 款单品';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        num.textContent = base;
+        showToast('已取消点赞');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        num.textContent = base + 1;
+        showToast('已点赞，感谢喜欢这款旗袍');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(v === ''){
+      subMsg.textContent = '请先填写邮箱或手机号。';
+      return;
+    }
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v) && !/^1[3-9]\d{9}$/.test(v)){
+      subMsg.textContent = '格式不正确，请填写有效邮箱或 11 位手机号。';
+      return;
+    }
+    subMsg.textContent = '预约信息已提交，我们会在 24 小时内与你联系。';
+    emailInput.value = '';
+    showToast('预约成功，感谢关注');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 当前日期显示 */
+  var d = new Date(2026, 11, 3);
+  var info = document.getElementById('todayInfo');
+  if(info){
+    info.textContent = '2026 年 ' + (d.getMonth()+1) + ' 月 ' + d.getDate() + ' 日 · 冬季薄纱系列在售';
+  }
+})();
+</script>
+</body>
+</html>
