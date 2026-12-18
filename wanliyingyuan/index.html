@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>万丽影院_城市中心观影体验_万丽影院杜比全景声与会员服务</title>
+<meta name="description" content="万丽影院提供杜比全景声影厅、激光巨幕与舒适人体工学座椅，覆盖购票、会员权益、影讯排片与包场服务，打造城市中心高端观影体验。">
+<meta name="keywords" content="万丽影院,观影体验,杜比全景声,激光巨幕,影讯排片,会员权益">
+<meta name="author" content="万丽影院">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.wanli-cinema.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="万丽影院_城市中心观影体验_万丽影院杜比全景声与会员服务">
+<meta property="og:description" content="万丽影院以杜比全景声影厅、激光巨幕与舒适座椅，为影迷提供从购票到会员权益的一站式观影体验。">
+<meta property="og:site_name" content="万丽影院">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "万丽影院",
+  "description": "万丽影院是位于城市中心的多厅影院，配备杜比全景声影厅、激光巨幕与人体工学座椅，提供在线购票、会员权益与包场服务。",
+  "url": "https://www.wanli-cinema.example/",
+  "telephone": "+86-400-800-2026",
+  "priceRange": "¥¥",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "星河路 88 号万丽广场 5 层",
+    "addressLocality": "上海市",
+    "addressRegion": "上海",
+    "postalCode": "200000",
+    "addressCountry": "CN"
+  },
+  "openingHours": "Mo-Su 09:00-24:00",
+  "sameAs": [
+    "https://www.wanli-cinema.example/weibo",
+    "https://www.wanli-cinema.example/douyin"
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#0f3d5c;
+    --brand-2:#1b6f8c;
+    --accent:#e2a03f;
+    --accent-soft:#f6e3c2;
+    --ink:#12222b;
+    --ink-soft:#3d5560;
+    --line:#dbe5ea;
+    --bg:#f4f8fa;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(15,61,92,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+  h1,h2,h3{line-height:1.35;color:var(--brand);margin:0 0 .6em;}
+  h1{font-size:clamp(1.6rem,4vw,2.5rem);letter-spacing:.5px;}
+  h2{font-size:clamp(1.3rem,2.6vw,1.85rem);}
+  h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+  p{margin:0 0 1em;color:var(--ink-soft);}
+  .wrap{width:min(1160px,92vw);margin:0 auto;}
+  .btn{
+    display:inline-block;padding:.72em 1.5em;border-radius:999px;
+    background:var(--brand);color:#fff;font-weight:600;border:2px solid var(--brand);
+    cursor:pointer;transition:.25s;font-size:.95rem;
+  }
+  .btn:hover,.btn:focus{background:var(--brand-2);border-color:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px);}
+  .btn-ghost{background:transparent;color:var(--brand);}
+  .btn-ghost:hover,.btn-ghost:focus{background:var(--brand);color:#fff;}
+  .btn-accent{background:var(--accent);border-color:var(--accent);color:#3a2606;}
+  .btn-accent:hover,.btn-accent:focus{background:#cf8d2c;border-color:#cf8d2c;color:#3a2606;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand);letter-spacing:1px;}
+  .logo .mark{
+    width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    display:grid;place-items:center;color:#fff;font-size:1rem;
+  }
+  .logo:hover{text-decoration:none;color:var(--brand);}
+  nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;}
+  nav a{display:block;padding:.45em .8em;border-radius:8px;color:var(--ink-soft);font-size:.94rem;font-weight:500;transition:.2s;}
+  nav a:hover,nav a:focus{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+  .nav-tools{display:flex;align-items:center;gap:.5rem;}
+  .nav-toggle{
+    display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+    padding:.4em .6em;font-size:1.2rem;color:var(--brand);cursor:pointer;
+  }
+  .search-wrap{position:relative;display:flex;align-items:center;}
+  .search-wrap input{
+    width:170px;padding:.5em .8em;border-radius:999px;border:1px solid var(--line);
+    background:#fff;font-size:.9rem;color:var(--ink);transition:.25s;
+  }
+  .search-wrap input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(27,111,140,.15);width:200px;}
+  .search-msg{
+    position:absolute;top:120%;left:0;right:0;background:#fff;border:1px solid var(--line);
+    border-radius:10px;padding:.55em .8em;font-size:.82rem;color:var(--ink-soft);
+    box-shadow:var(--shadow);display:none;z-index:10;
+  }
+  .search-msg.show{display:block;}
+
+  /* Hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(115deg,rgba(10,38,56,.94) 0%,rgba(15,61,92,.86) 45%,rgba(27,111,140,.72) 100%),
+      url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  }
+  .hero .wrap{padding:clamp(3rem,8vw,6rem) 0;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;}
+  .hero h1{color:#fff;margin-bottom:.35em;}
+  .hero p{color:#dceaf1;font-size:1.05rem;}
+  .hero .tagline{
+    display:inline-block;background:rgba(226,160,63,.18);border:1px solid var(--accent);
+    color:var(--accent-soft);padding:.3em 1em;border-radius:999px;font-size:.85rem;
+    letter-spacing:1px;margin-bottom:1.1rem;
+  }
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+  .hero-card{
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+    border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(6px);
+  }
+  .hero-card h3{color:#fff;margin-bottom:.5em;font-size:1.05rem;}
+  .hero-card ul{list-style:none;padding:0;margin:0;font-size:.92rem;color:#d4e6ee;}
+  .hero-card li{display:flex;justify-content:space-between;gap:1rem;padding:.5em 0;border-bottom:1px dashed rgba(255,255,255,.18);}
+  .hero-card li:last-child{border-bottom:0;}
+  .hero-card li b{color:var(--accent-soft);font-weight:600;}
+
+  /* Section basics */
+  section{padding:clamp(2.6rem,6vw,4.5rem) 0;}
+  .sec-head{max-width:760px;margin-bottom:2rem;}
+  .sec-head .kicker{
+    display:inline-block;font-size:.82rem;letter-spacing:2px;color:var(--brand-2);
+    font-weight:700;text-transform:uppercase;margin-bottom:.4rem;
+  }
+  .sec-head p{margin-top:.4em;}
+
+  /* Feature grid */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .card{
+    background:var(--card);border-radius:var(--radius);padding:1.6rem;
+    border:1px solid var(--line);box-shadow:0 2px 6px rgba(15,61,92,.04);
+    transition:.28s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd6e1;}
+  .card .ico{
+    width:48px;height:48px;border-radius:12px;background:var(--accent-soft);
+    display:grid;place-items:center;font-size:1.35rem;margin-bottom:.9rem;
+  }
+  .card h3{margin-bottom:.4em;}
+  .card p{font-size:.94rem;margin-bottom:0;}
+
+  /* Schedule */
+  .schedule{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+  .chip{
+    padding:.42em 1.05em;border-radius:999px;border:1px solid var(--line);background:#fff;
+    color:var(--ink-soft);font-size:.88rem;cursor:pointer;transition:.2s;font-weight:500;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .film-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .film{
+    background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    display:flex;flex-direction:column;transition:.28s;
+  }
+  .film:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .film figure{margin:0;overflow:hidden;aspect-ratio:16/9;background:#e6eef2;}
+  .film figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+  .film:hover figure img{transform:scale(1.06);}
+  .film-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1;}
+  .film-body h3{font-size:1.08rem;margin-bottom:.3em;}
+  .film-meta{font-size:.82rem;color:#6a8391;margin-bottom:.55em;letter-spacing:.3px;}
+  .film-body p{font-size:.9rem;flex:1;margin-bottom:.9em;}
+  .tag{
+    display:inline-block;font-size:.75rem;padding:.15em .7em;border-radius:6px;
+    background:var(--accent-soft);color:#7a5514;margin-right:.4em;margin-bottom:.5em;font-weight:600;
+  }
+  .rate{display:flex;align-items:center;gap:.5rem;font-size:.85rem;color:var(--ink-soft);margin-bottom:.8em;}
+  .stars{color:var(--accent);letter-spacing:2px;}
+  .film-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;}
+  .mini-btn{
+    border:1px solid var(--line);background:#fff;border-radius:8px;padding:.35em .8em;
+    font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+  }
+  .mini-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+  .mini-btn.on{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+  /* Experience split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center;}
+  .split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .split figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+  .split ul{padding-left:1.15em;color:var(--ink-soft);}
+  .split li{margin-bottom:.45em;}
+
+  /* Members */
+  .members{background:linear-gradient(160deg,#0f3d5c,#123c4f 60%,#164a5e);color:#dbeaf1;}
+  .members h2{color:#fff;}
+  .members p{color:#c4dce7;}
+  .plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:2rem;}
+  .plan{
+    background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+    border-radius:var(--radius);padding:1.6rem;transition:.25s;
+  }
+  .plan:hover{background:rgba(255,255,255,.12);transform:translateY(-4px);}
+  .plan.hot{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset;}
+  .plan h3{color:#fff;font-size:1.1rem;}
+  .plan .price{font-size:1.9rem;color:var(--accent-soft);font-weight:800;margin:.3em 0 .5em;}
+  .plan .price small{font-size:.85rem;font-weight:400;color:#b9d2de;}
+  .plan ul{list-style:none;padding:0;margin:0 0 1.2rem;font-size:.9rem;color:#cfe3ec;}
+  .plan li{padding:.32em 0;border-bottom:1px dashed rgba(255,255,255,.12);}
+  .plan li:last-child{border-bottom:0;}
+  .plan .btn{width:100%;text-align:center;}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:.8rem;max-width:900px;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:#fff;border:0;padding:1.05rem 1.3rem;
+    font-size:1rem;font-weight:600;color:var(--brand);cursor:pointer;display:flex;
+    justify-content:space-between;gap:1rem;align-items:center;transition:.2s;
+  }
+  .faq-q:hover{background:#f0f7fa;}
+  .faq-q .arrow{transition:transform .3s;color:var(--accent);font-size:1.1rem;}
+  .faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.3rem;}
+  .faq-a p{font-size:.94rem;margin:0;padding:.2rem 0 1.1rem;}
+
+  /* Contact / join */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start;}
+  .info-list{list-style:none;padding:0;margin:0;}
+  .info-list li{display:flex;gap:.8rem;padding:.75em 0;border-bottom:1px dashed var(--line);font-size:.95rem;color:var(--ink-soft);}
+  .info-list li b{color:var(--brand);min-width:4.5em;display:inline-block;font-weight:600;}
+  form.join{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.7rem;box-shadow:var(--shadow);}
+  form.join label{display:block;font-size:.88rem;font-weight:600;color:var(--brand);margin:.7em 0 .3em;}
+  form.join input,form.join select,form.join textarea{
+    width:100%;padding:.65em .9em;border:1px solid var(--line);border-radius:10px;
+    font-family:inherit;font-size:.93rem;color:var(--ink);background:#fbfdfe;transition:.2s;
+  }
+  form.join input:focus,form.join select:focus,form.join textarea:focus{
+    outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(27,111,140,.14);
+  }
+  .form-msg{font-size:.86rem;color:#1d7a4d;margin-top:.7em;display:none;}
+  .form-msg.show{display:block;}
+
+  /* Footer */
+  footer.site{background:#0c2b3c;color:#a9c4d1;padding:3rem 0 1.6rem;font-size:.92rem;}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8em;}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;}
+  footer.site a{color:#a9c4d1;}
+  footer.site a:hover{color:var(--accent);}
+  footer ul{list-style:none;padding:0;margin:0;}
+  footer li{margin-bottom:.45em;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#7d9aa9;}
+
+  /* Toast & modal */
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+    background:var(--brand);color:#fff;padding:.7em 1.4em;border-radius:999px;
+    font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:100;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(8,28,40,.55);display:none;z-index:90;
+    align-items:center;justify-content:center;padding:1.2rem;
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+    padding:1.8rem;box-shadow:0 20px 50px rgba(0,0,0,.25);max-height:86vh;overflow:auto;
+  }
+  .modal h3{margin-bottom:.6em;}
+  .modal .close{
+    float:right;border:0;background:transparent;font-size:1.3rem;cursor:pointer;color:#7d9aa9;
+  }
+  .modal .close:hover{color:var(--brand);}
+  .back-top{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;
+    font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+  }
+  .back-top.show{opacity:1;pointer-events:auto;}
+  .back-top:hover{background:var(--accent);color:#3a2606;}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr;}
+    .hero-card{order:-1;}
+    .grid-3,.plan-grid{grid-template-columns:repeat(2,1fr);}
+    .film-grid{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .search-wrap input{width:140px;}
+    .search-wrap input:focus{width:160px;}
+  }
+  @media (max-width:768px){
+    nav{
+      display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+      border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+    }
+    nav.open{display:block;}
+    nav ul{flex-direction:column;gap:.15rem;}
+    nav a{padding:.65em .8em;}
+    .nav-toggle{display:block;}
+    .search-wrap input{width:120px;}
+    .grid-3,.plan-grid,.film-grid,.split,.contact-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-actions .btn{flex:1;text-align:center;}
+    .film figure{aspect-ratio:16/9;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo"><span class="mark">万</span>万丽影院</a>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#feature">影厅特色</a></li>
+        <li><a href="#schedule">影讯排片</a></li>
+        <li><a href="#experience">观影体验</a></li>
+        <li><a href="#members">会员权益</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-wrap">
+        <input type="search" id="siteSearch" placeholder="搜索影讯 / 影厅" aria-label="搜索影讯或影厅内容">
+        <div class="search-msg" id="searchMsg"></div>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="tagline">城市中心 · 沉浸声画 · 全年无休</span>
+        <h1 id="heroTitle">万丽影院：把每一场电影，都变成值得回味的夜晚</h1>
+        <p>万丽影院坐落于城市核心商圈，拥有杜比全景声影厅、激光巨幕厅与人体工学座椅影厅。我们相信，好的观影体验来自声音的层次、画面的通透，也来自你在散场后仍愿意多停留片刻的那份从容。</p>
+        <div class="hero-actions">
+          <a href="#schedule" class="btn">查看本周影讯</a>
+          <a href="#members" class="btn btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.6)">加入万丽会员</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日影厅动态">
+        <h3>今日影厅动态</h3>
+        <ul>
+          <li><span>激光巨幕厅</span><b>余票充足</b></li>
+          <li><span>杜比全景声 1 号厅</span><b>19:30 即将售罄</b></li>
+          <li><span>情侣沙发厅</span><b>余 12 席</b></li>
+          <li><span>营业时间</span><b>09:00 - 24:00</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="feature" aria-labelledby="featureTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Why Wanli</span>
+        <h2 id="featureTitle">万丽影院的四个坚持</h2>
+        <p>从银幕亮度到座椅间距，从空调风感到散场动线，万丽影院把观影拆解成一个个可被感知的细节，并为每一个细节设定了自己的标准。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔊</div>
+          <h3>杜比全景声影厅</h3>
+          <p>万丽影院在核心影厅配置全景声系统，顶部与环绕声道共同构成三维声场。雨滴落在画面左侧时，声音也来自左侧，让观众不必仰赖字幕也能读懂画面里的空间关系。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎞️</div>
+          <h3>激光巨幕放映</h3>
+          <p>激光光源带来更高亮度与更稳定的色彩表现，暗部细节不再糊成一片。万丽影院巨幕厅的银幕宽度超过 20 米，却依然保持边缘与中心的清晰度一致。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">💺</div>
+          <h3>人体工学座椅</h3>
+          <p>加宽坐垫、加高靠背与前后排 1.2 米间距，让身高不同的观众都能找到舒服的姿势。万丽影院还设有情侣沙发厅与亲子厅，满足不同人群的观影需求。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🍿</div>
+          <h3>现制卖品吧台</h3>
+          <p>爆米花现爆现装，饮品提供低糖选项。万丽影院卖品吧台支持会员积分抵扣，散场后也可以单独购买，不必担心错过片头。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🅿️</div>
+          <h3>便捷停车与动线</h3>
+          <p>影城所在广场提供地下停车位，观影凭票可享停车优惠。万丽影院入口与电梯厅均有清晰指引，从停车到取票平均步行时间不超过四分钟。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">♿</div>
+          <h3>无障碍友好设计</h3>
+          <p>影厅设置轮椅席位与陪同座，通道宽度满足轮椅通行。万丽影院在取票机与卫生间均配置低位操作面板，让每位观众都能轻松完成观影流程。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section id="schedule" class="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Now Showing</span>
+        <h2 id="scheduleTitle">万丽影院本周影讯与排片</h2>
+        <p>以下为万丽影院本周重点影片，点击标签可筛选不同类型。排片信息每日更新，实际场次以现场与购票页面为准。</p>
+      </div>
+      <div class="filters" role="group" aria-label="影片类型筛选">
+        <button class="chip active" data-type="all">全部</button>
+        <button class="chip" data-type="剧情">剧情</button>
+        <button class="chip" data-type="科幻">科幻</button>
+        <button class="chip" data-type="动画">动画</button>
+        <button class="chip" data-type="纪录">纪录</button>
+      </div>
+      <div class="film-grid" id="filmGrid">
+        <article class="film" data-type="科幻">
+          <figure><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=60" alt="万丽影院激光巨幕厅放映科幻影片的场景"></figure>
+          <div class="film-body">
+            <h3>星河回声</h3>
+            <div class="film-meta">科幻 / 142 分钟 / 激光巨幕厅</div>
+            <span class="tag">杜比全景声</span><span class="tag">巨幕</span>
+            <p>一支深空探测队在返航途中收到来自故乡的延迟信号。影片以克制的叙事讨论记忆与距离，万丽影院巨幕厅的声场让飞船引擎的低频震动更具沉浸感。</p>
+            <div class="rate"><span class="stars" aria-hidden="true">★★★★☆</span><span>观众评分 8.7</span></div>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" data-count="128">♡ 想看 <span class="num">128</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="film" data-type="剧情">
+          <figure><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=60" alt="万丽影院剧情影厅内观众安静观影的画面"></figure>
+          <div class="film-body">
+            <h3>长街晚风</h3>
+            <div class="film-meta">剧情 / 118 分钟 / 全景声 1 号厅</div>
+            <span class="tag">口碑佳作</span><span class="tag">城市题材</span>
+            <p>一条老街的四季变迁，串起三代人的日常。万丽影院全景声厅把街市的环境声还原得细密自然，观众常说散场后仍能听见风穿过巷口的声音。</p>
+            <div class="rate"><span class="stars" aria-hidden="true">★★★★★</span><span>观众评分 9.1</span></div>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" data-count="206">♡ 想看 <span class="num">206</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="film" data-type="动画">
+          <figure><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" alt="万丽影院亲子厅放映动画电影的画面"></figure>
+          <div class="film-body">
+            <h3>云朵邮差</h3>
+            <div class="film-meta">动画 / 96 分钟 / 亲子厅</div>
+            <span class="tag">亲子推荐</span><span class="tag">周末场</span>
+            <p>一只小云朵负责把信送到人间，却总在途中被风景耽搁。万丽影院亲子厅调低了音量上限并加密场间清洁，适合带孩子完成第一次影院体验。</p>
+            <div class="rate"><span class="stars" aria-hidden="true">★★★★☆</span><span>观众评分 8.5</span></div>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" data-count="94">♡ 想看 <span class="num">94</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="film" data-type="纪录">
+          <figure><img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=800&q=60" alt="万丽影院放映自然纪录影片的银幕画面"></figure>
+          <div class="film-body">
+            <h3>海岸线笔记</h3>
+            <div class="film-meta">纪录 / 88 分钟 / 全景声 2 号厅</div>
+            <span class="tag">自然影像</span><span class="tag">会员专场</span>
+            <p>摄制组沿着海岸记录潮汐与渔村的一年。万丽影院为这部纪录片安排了会员专场，映后设有十五分钟的影像交流环节。</p>
+            <div class="rate"><span class="stars" aria-hidden="true">★★★★☆</span><span>观众评分 8.3</span></div>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" data-count="67">♡ 想看 <span class="num">67</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="film" data-type="剧情">
+          <figure><img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=60" alt="万丽影院情侣沙发厅的观影环境"></figure>
+          <div class="film-body">
+            <h3>星期三的信</h3>
+            <div class="film-meta">剧情 / 124 分钟 / 情侣沙发厅</div>
+            <span class="tag">爱情</span><span class="tag">沙发厅</span>
+            <p>两人用十年时间写下未寄出的信。万丽影院情侣沙发厅设有独立扶手与小桌板，适合慢节奏影片，也适合两个人安静地看完一段故事。</p>
+            <div class="rate"><span class="stars" aria-hidden="true">★★★★☆</span><span>观众评分 8.6</span></div>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" data-count="153">♡ 想看 <span class="num">153</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="film" data-type="科幻">
+          <figure><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" alt="万丽影院巨幕厅科幻影片的视觉效果"></figure>
+          <div class="film-body">
+            <h3>零点折返</h3>
+            <div class="film-meta">科幻 / 130 分钟 / 激光巨幕厅</div>
+            <span class="tag">动作</span><span class="tag">高帧率</span>
+            <p>一次实验让时间在午夜重复。影片高速动作场面密集，万丽影院激光巨幕厅的高帧率放映能减少拖影，让追逐段落更清晰。</p>
+            <div class="rate"><span class="stars" aria-hidden="true">★★★★☆</span><span>观众评分 8.4</span></div>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" data-count="181">♡ 想看 <span class="num">181</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" aria-labelledby="expTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">The Experience</span>
+        <h2 id="expTitle">从取票到散场，万丽影院如何安排你的两个小时</h2>
+        <p>观影体验不是从灯光熄灭才开始的。万丽影院把等待、入场、放映与散场视为一条完整的动线，并逐段打磨。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=60" alt="万丽影院影厅内部座椅与银幕的观影环境">
+        </figure>
+        <div>
+          <h3>等待也可以很舒服</h3>
+          <p>万丽影院在候映区设置了阅读灯与充电插座，取票机旁提供当日排片小卡。提前到场的观众不必站在走廊里刷手机，也可以坐下来翻几页书，等开场铃响。</p>
+          <h3>入场前的三个细节</h3>
+          <ul>
+            <li>影厅门口标注本场音效制式与银幕尺寸，方便观众选择合适座位。</li>
+            <li>卖品吧台提供杯架与纸巾，热饮使用防倾倒杯盖。</li>
+            <li>迟到观众由引导员在画面较暗的段落带入，减少对其他观众的打扰。</li>
+          </ul>
+          <h3>散场之后</h3>
+          <p>万丽影院在散场通道设置了影评留言板和下一周新片预告屏。观众可以顺手写下几句感受，也可以扫码加入会员，把这次观影延伸到下一次。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Members -->
+  <section id="members" class="members" aria-labelledby="memberTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Membership</span>
+        <h2 id="memberTitle">万丽影院会员权益</h2>
+        <p>万丽影院会员不是一张打折卡，而是一套围绕观影习惯设计的权益组合。购票折扣、优先选座、积分兑换与专属专场，都指向同一个目标：让你更从容地走进影厅。</p>
+      </div>
+      <div class="plan-grid">
+        <article class="plan">
+          <h3>光影卡</h3>
+          <div class="price">¥99 <small>/ 年</small></div>
+          <ul>
+            <li>购票享 9 折</li>
+            <li>生日当月赠观影券 1 张</li>
+            <li>卖品吧台积分累计</li>
+            <li>会员专属场次提醒</li>
+          </ul>
+          <button class="btn btn-ghost join-plan" style="color:#fff;border-color:rgba(255,255,255,.5)" data-plan="光影卡">了解权益</button>
+        </article>
+        <article class="plan hot">
+          <h3>全景声卡</h3>
+          <div class="price">¥299 <small>/ 年</small></div>
+          <ul>
+            <li>购票享 8.5 折</li>
+            <li>全景声厅优先选座</li>
+            <li>每月 1 张免费观影券</li>
+            <li>免费升级中桶爆米花</li>
+            <li>纪录影片映后交流优先报名</li>
+          </ul>
+          <button class="btn btn-accent join-plan" data-plan="全景声卡">立即加入</button>
+        </article>
+        <article class="plan">
+          <h3>巨幕尊享卡</h3>
+          <div class="price">¥599 <small>/ 年</small></div>
+          <ul>
+            <li>购票享 8 折</li>
+            <li>激光巨幕厅专属座位区</li>
+            <li>每月 2 张免费观影券</li>
+            <li>包场与团体票优先预约</li>
+            <li>专属客服与快速通道</li>
+          </ul>
+          <button class="btn btn-ghost join-plan" style="color:#fff;border-color:rgba(255,255,255,.5)" data-plan="巨幕尊享卡">了解权益</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于万丽影院的常见问题</h2>
+        <p>以下问题来自万丽影院前台与会员社群的常见咨询，如果你还有疑问，欢迎通过页面底部的联系方式找到我们。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>万丽影院可以带外食入场吗？</span><span class="arrow">＋</span></button>
+          <div class="faq-a"><p>万丽影院允许携带无异味、无汤水的轻食入场，但不建议携带影响他人观影气味的食物。影厅内提供杯架，热饮请使用带盖容器。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>会员积分如何累计和兑换？</span><span class="arrow">＋</span></button>
+          <div class="faq-a"><p>在万丽影院购票与卖品消费均可累计积分，积分可在卖品吧台兑换饮品或小食，也可在会员日兑换观影券。积分有效期为自获取之日起十二个月。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>全景声厅和巨幕厅应该怎么选？</span><span class="arrow">＋</span></button>
+          <div class="faq-a"><p>如果你更在意声音的空间层次，推荐万丽影院全景声厅；如果影片以视觉奇观为主，激光巨幕厅的银幕尺寸与亮度会更合适。购票页面会标注每个影厅的音效制式与银幕尺寸。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>可以预约包场或团体观影吗？</span><span class="arrow">＋</span></button>
+          <div class="faq-a"><p>万丽影院提供包场与团体票服务，适用于公司团建、生日观影与小型放映活动。建议提前三个工作日联系客服，我们会根据人数与影片时长安排合适影厅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>儿童观影有年龄限制吗？</span><span class="arrow">＋</span></button>
+          <div class="faq-a"><p>万丽影院亲子厅对儿童身高与年龄无硬性限制，但建议家长根据影片分级选择。亲子厅会适当调低音量，并在场间增加清洁频次。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / join -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Contact</span>
+        <h2 id="contactTitle">找到万丽影院</h2>
+        <p>无论你是第一次来，还是已经把万丽影院当作周末的固定去处，我们都希望这段路程足够简单。</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <ul class="info-list">
+            <li><b>影城地址</b><span>星河路 88 号万丽广场 5 层，地铁 3 号线星河路站 B 口步行约 260 米。</span></li>
+            <li><b>营业时间</b><span>每日 09:00 - 24:00，节假日首场时间以排片为准。</span></li>
+            <li><b>咨询电话</b><span>400-800-2026（每日 10:00 - 22:00 人工接听）</span></li>
+            <li><b>停车信息</b><span>广场地下二层提供停车位，观影凭票可享三小时停车优惠。</span></li>
+            <li><b>团体业务</b><span>包场、团体票与映前活动合作，请发送需求至 service@wanli-cinema.example。</span></li>
+          </ul>
+          <p style="margin-top:1rem">万丽影院每年举办公益放映与青年短片展映，欢迎本地创作者通过投稿入口与我们联系，让更多作品被看见。</p>
+          <button class="btn" id="openSubmit">投稿 / 合作入口</button>
+        </div>
+        <form class="join" id="joinForm" aria-label="万丽影院会员订阅表单">
+          <h3>订阅万丽影讯</h3>
+          <p style="font-size:.9rem">每周一发送当周排片、会员专场与映后活动提醒，随时可退订。</p>
+          <label for="name">称呼</label>
+          <input id="name" name="name" type="text" placeholder="怎么称呼你" required>
+          <label for="phone">手机号</label>
+          <input id="phone" name="phone" type="tel" placeholder="用于接收取票与活动提醒" required>
+          <label for="prefer">偏好影厅</label>
+          <select id="prefer" name="prefer">
+            <option>激光巨幕厅</option>
+            <option>杜比全景声厅</option>
+            <option>情侣沙发厅</option>
+            <option>亲子厅</option>
+          </select>
+          <label for="note">想对我们说的话</label>
+          <textarea id="note" name="note" rows="3" placeholder="例如：希望增加工作日晚间场次"></textarea>
+          <button type="submit" class="btn btn-accent" style="margin-top:1.1rem;width:100%">提交订阅</button>
+          <div class="form-msg" id="formMsg">已收到，我们会把最新影讯发给你。</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>万丽影院</h3>
+        <p style="color:#a9c4d1">万丽影院以杜比全景声影厅、激光巨幕与人体工学座椅，为城市观众提供稳定、舒适、值得反复到来的观影体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#feature">影厅特色</a></li>
+          <li><a href="#schedule">影讯排片</a></li>
+          <li><a href="#members">会员权益</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#contact">包场与团体票</a></li>
+          <li><a href="#contact">停车指引</a></li>
+          <li><a href="#contact">无障碍观影</a></li>
+          <li><a href="#contact">投稿与合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>咨询：400-800-2026</li>
+          <li>邮箱：service@wanli-cinema.example</li>
+          <li>地址：星河路 88 号万丽广场 5 层</li>
+          <li>营业：每日 09:00 - 24:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 万丽影院 · 保留所有权利</span>
+      <span>本页面信息更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿 / 合作</h3>
+    <p id="modalBody">万丽影院欢迎本地创作者、影评人与活动主办方联系我们。请将作品简介、活动方案与联系方式发送至 service@wanli-cinema.example，我们会在三个工作日内回复。</p>
+    <button class="btn" id="modalOk" style="margin-top:.8rem">我知道了</button>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '×' : '☰';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Search filter */
+  var searchInput = document.getElementById('siteSearch');
+  var searchMsg = document.getElementById('searchMsg');
+  var films = Array.prototype.slice.call(document.querySelectorAll('.film'));
+  searchInput.addEventListener('input', function(){
+    var kw = this.value.trim().toLowerCase();
+    if(!kw){
+      films.forEach(function(f){ f.style.display = ''; });
+      searchMsg.classList.remove('show');
+      return;
+    }
+    var hits = 0;
+    films.forEach(function(f){
+      var text = f.textContent.toLowerCase();
+      var match = text.indexOf(kw) !== -1;
+      f.style.display = match ? '' : 'none';
+      if(match) hits++;
+    });
+    searchMsg.textContent = hits ? '找到 ' + hits + ' 部相关影片' : '暂未找到相关影片，试试“科幻”或“动画”';
+    searchMsg.classList.add('show');
+  });
+  searchInput.addEventListener('blur', function(){
+    setTimeout(function(){ searchMsg.classList.remove('show'); }, 1800);
+  });
+
+  /* Tag filter */
+  var chips = document.querySelectorAll('.chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var type = chip.getAttribute('data-type');
+      films.forEach(function(f){
+        f.style.display = (type === 'all' || f.getAttribute('data-type') === type) ? '' : 'none';
+      });
+      searchInput.value = '';
+      searchMsg.classList.remove('show');
+    });
+  });
+
+  /* Like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.toggle('on')){
+        count++;
+        btn.innerHTML = '♥ 已想看 <span class="num">' + count + '</span>';
+        showToast('已加入想看清单');
+      } else {
+        count--;
+        btn.innerHTML = '♡ 想看 <span class="num">' + count + '</span>';
+        showToast('已取消想看');
+      }
+      btn.setAttribute('data-count', count);
+    });
+  });
+
+  /* Favorite */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('on')){
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏至万丽影迷清单');
+      } else {
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Plan buttons */
+  document.querySelectorAll('.join-plan').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('已为你展开「' + btn.getAttribute('data-plan') + '」权益说明，可到前台办理');
+    });
+  });
+
+  /* Form */
+  var joinForm = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    formMsg.classList.add('show');
+    showToast('订阅成功，感谢关注万丽影院');
+    joinForm.reset();
+    setTimeout(function(){ formMsg.classList.remove('show'); }, 4000);
+  });
+
+  /* Modal */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal('投稿 / 合作', '万丽影院欢迎本地创作者、影评人与活动主办方联系我们。请将作品简介、活动方案与联系方式发送至 service@wanli-cinema.example，我们会在三个工作日内回复。');
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* Back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
